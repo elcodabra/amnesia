@@ -1,0 +1,7 @@
+# Competitive research and experiment specification
+
+Date: 2026-12-02. Status: proposed; desk research only, no hands-on benchmark. Targets are hypotheses, not measured results.
+
+Extend spec-mcp-memory-benchmark.md to Agentmemory, Memori and OpenMemory. Agentmemory official https://github.com/rohitg00/agentmemory/blob/main/README.md reports 84.7% strict recall-all@5 vs 72.1% lexical on 470 answerable LongMemEval-S questions, 30 excluded, no paid API; component only, not end-to-end. Earlier development baseline https://github.com/rohitg00/agentmemory/blob/main/docs/benchmarks/2026-10-09-evaluation-baseline.md is not held-out. Memori https://github.com/MemoriLabs/Memori claims agent trace ingestion; PH https://www.producthunt.com/products/memori-labs reports 81.95% LoCoMo, not comparable. OpenMemory https://github.com/mem0ai/mem0/tree/main/openmemory offers shared MCP memory per PH https://www.producthunt.com/products/openmemory-mcp-2. P1: pin versions/licenses, run same 100 synthetic memories/30 queries/20 corrections/10 deletions, plus frozen LongMemEval-S split; compare retrieval separately from answer generation with identical model and token budget; three runs, strict recall-all@5, source precision, stale facts, deletion leakage, cost, p95. Zero scope leaks and deleted fact resurfacing; report unsupported operations as N/A, no real transcripts.
+
+Record versions, source URLs, dates, raw measurements, failures and limitations; no paid or production changes without approval.
